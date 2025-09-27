@@ -1,0 +1,31 @@
+#nav ul{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    background-color: rgba(0, 0, 255, 0.445);
+    padding: 2%;
+}
+nav a{
+    color: rgb(132, 210, 30);
+    text-decoration: none;
+    text-transform: capitalize;
+}
+#gallery img{
+    height: 300px;
+    width: 300px;
+    border-radius: 25% 0 25% 0;
+}
+#gallery{
+    display: flex;
+    text-align: center;
+}
+#contact img{
+    height: 300px;
+    width: 300px;
+    border-radius: 25% 0 25%  0;
+}
+#footer{
+    text-align: center;
+    justify-content: center;
+    background-color: rgba(0, 253, 169, 0.76);
+}
